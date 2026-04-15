@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Pedidos - El Punto de Jose</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h1>📦 Pedidos</h1>
+
+  <button onclick="cargarPedidos()">🔄 Refrescar</button>
+
+  <h2>➕ Nuevo Pedido</h2>
+
+  <div class="form">
+    <span>Nombre del cliente</span>
+    <input id="cliente" placeholder="Cliente">
+    <span>Producto</span>
+    <input id="producto" placeholder="Producto" value="Butifarra">
+    <span>Cantidad</span>
+    <input id="cantidad" type="number" placeholder="Cantidad">
+    <span>Total butifarras</span>
+    <input id="total" type="number" placeholder="Total">
+    <span>Dirección del cliente</span>
+    <input id="direccion" placeholder="Dirección">
+    <span>Complemento (torre o apto)</span>
+    <input id="complemento" placeholder="Complemento">
+    <span>Telefono</span>
+    <input id="telefono" placeholder="Teléfono">
+    <span>Dirección del cliente</span>
+    <input id="valor_domicilio" type="number" placeholder="Domicilio">
+    <span>Fecha de entrega</span>
+    <input id="fecha_entrega" type="date">
+    <span>Observaciones (con cuerito, preguntar por... etc)</span>
+    <input id="observaciones" placeholder="Observaciones">
+
+    <button onclick="crearPedido()">Guardar</button>
+  </div>
+
+  <h2>📋 Lista</h2>
+
+  <div id="lista"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
